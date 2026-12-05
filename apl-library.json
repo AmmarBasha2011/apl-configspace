@@ -1,0 +1,20 @@
+{
+  "name": "configspace",
+  "package": "ConfigSpace",
+  "version": "1.0.0",
+  "title": "مكتبة configspace — مكتبة ConfigSpace للغة APL للغة APL",
+  "description": "مكتبة ConfigSpace للغة APL. كلمات عربية للغة APL تلف حزمة ConfigSpace.",
+  "entry": "configspace_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ConfigSpace"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "configspace"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-configspace"
+}
